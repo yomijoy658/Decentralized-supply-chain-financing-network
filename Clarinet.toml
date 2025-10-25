@@ -1,23 +1,11 @@
 [project]
-name = 'Decentralized-supply-chain-financing-network'
-description = ''
-authors = []
-telemetry = true
-cache_dir = './.cache'
+name = "Decentralized-supply-chain-financing-network"
+description = "Supply chain financing platform"
+authors = ["yomijoy658"]
+telemetry = false
+cache_dir = ".cache"
 requirements = []
-[contracts.supply-tier-financier]
-path = 'contracts/supply-tier-financier.clar'
-clarity_version = 3
-epoch = 3.1
+[contracts]
+[repl]
 [repl.analysis]
-passes = ['check_checker']
-
-[repl.analysis.check_checker]
-strict = false
-trusted_sender = false
-trusted_caller = false
-callee_filter = false
-
-[repl.remote_data]
-enabled = false
-api_url = 'https://api.hiro.so'
+passes = ["check_checker"]
